@@ -1,0 +1,6 @@
+{
+  "name": "Murlidhar Garba Classes",
+  "description": "Premeir Garba and Dance Academy in Gandhinagar, featuring premium interactive, visual, and rhythmic cultural showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

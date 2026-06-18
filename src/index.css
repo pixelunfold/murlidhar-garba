@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom premium visual animations */
+@keyframes spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 24s linear infinite;
+}
+
+/* Hardware accelerated CSS keyframes for maximum rendering scores */
+@keyframes radar-sweep {
+  0% { transform: rotate(0deg); opacity: 0.15; }
+  50% { opacity: 0.35; }
+  100% { transform: rotate(360deg); opacity: 0.15; }
+}
+@keyframes subtle-glow {
+  0%, 100% { filter: drop-shadow(0 0 4px rgba(244,201,93,0.25)); }
+  50% { filter: drop-shadow(0 0 10px rgba(244,201,93,0.5)); }
+}
+@keyframes bounce-subtle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+@keyframes spin-reverse {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.animate-radar-sweep {
+  animation: radar-sweep 8s linear infinite;
+}
+.animate-subtle-glow {
+  animation: subtle-glow 3.5s ease-in-out infinite;
+}
+.animate-bounce-subtle {
+  animation: bounce-subtle 2.5s ease-in-out infinite;
+}
+.animate-spin-reverse {
+  animation: spin-reverse 18s linear infinite;
+}
+
